@@ -21,9 +21,21 @@ Tout tient dans `index.html` : aucune installation, aucune dépendance, et la pa
 
 Sur ordinateur, les flèches gauche et droite passent d'une étape à l'autre.
 
+## Version 2 (prototype)
+
+Le dossier `v2/` contient la refonte : la carte devient l'interface principale. Le site actuel n'est pas modifié. Ouvrir `v2/index.html`, sans installation ni serveur.
+
+- `donnees.js` : la source unique (lignes, stations, correspondances, glossaire, parcours). Pour changer un texte, c'est le seul fichier à modifier.
+- `carte.js` : dessin SVG, zoom, déplacement, sélection.
+- `app.js` : pages, recherche, glossaire, favoris (gardés dans le navigateur).
+- `style.css` : couleurs, typographie et composants.
+
+Les anciennes adresses (`#personnelles`, `#personnelles-3`) mènent à la bonne page de la V2.
+
 ## À savoir
 
 - Contenu éducatif, à jour en décembre 2026. Ne constitue pas un conseil financier.
 - Les plafonds, les taux et les budgets changent : vérifiez les sources officielles.
 - Contenu et code réalisés avec l'aide de Claude (Anthropic).
+- V2 : polices Geist, Geist Mono et Inter, sous licence SIL Open Font License 1.1 (`v2/polices/LICENCE.txt`).
 - Police [Overpass](https://github.com/RedHatOfficial/Overpass), sous licence SIL Open Font License 1.1.
