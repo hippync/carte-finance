@@ -1,4 +1,4 @@
-/* Carte Finance V2. Une ligne porte deux couleurs :
+/* Carte Finance. Une ligne porte deux couleurs :
    --c pour les tracés et les aplats, --e (encre) pour le texte, contraste d'au moins 4,5:1 sur le fond. */
 @font-face { font-family: Geist; src: url(polices/geist-latin-wght-normal.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: Inter; src: url(polices/inter-latin-wght-normal.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
